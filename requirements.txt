@@ -1,0 +1,10 @@
+faiss-cpu
+groq
+langchain-groq
+Python-dotenv
+Pypdf2
+Pypdf
+langchain_google_genai
+langchain
+streamlit
+langchain_community
